@@ -1,0 +1,38 @@
+# Data — kept local (recordings, role-play scripts, clinical ref, corpus).
+# Inventory + provenance documented in CLAUDE.md.
+data/
+*.jsonl
+
+# Models / checkpoints
+models/
+checkpoints/
+*.nemo
+*.ckpt
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+.env
+
+# Agent handoff — keep local, not on remote
+CLAUDE.md
+.claude/

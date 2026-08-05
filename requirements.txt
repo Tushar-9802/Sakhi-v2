@@ -1,0 +1,21 @@
+# Sakhi-v2 ASR research. Python 3.12, uv-managed venv (uv venv venv).
+# torch: install the cu128 stable build (supports Blackwell sm_120):
+#   uv pip install -p .\venv torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+
+# IndicConformer via HF trust_remote_code — no NeMo needed for inference
+transformers>=5.0
+onnxruntime>=1.28.0   # onnxruntime-gpu for CUDAExecutionProvider
+soundfile>=0.14.0
+numpy
+
+# ASR baseline (Whisper)
+faster-whisper>=1.2.0
+ctranslate2>=4.7.0
+
+# Evaluation
+jiwer>=3.0.0
+hindi-normalize>=0.1.0
+
+huggingface_hub>=1.0
+
+# M2 (synthetic audio gen): datasets, TTS deps — added when that phase starts
